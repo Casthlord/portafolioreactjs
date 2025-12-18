@@ -1,0 +1,118 @@
+/* styles.css */ 
+:root { 
+ --bg: #9b6c41; 
+ /* slate-900 */ 
+ --card: #4cb438; 
+ /* gray-900 */ 
+ --text: #ffffff; 
+ /* gray-200 */ 
+ --muted: #9ca3af; 
+ /* gray-400 */ 
+ --accent: #101a1b; 
+ /* cyan-400 */ 
+} 
+* { 
+ box-sizing: border-box 
+} 
+body { 
+ margin: 0; 
+ background: linear-gradient(180deg, hsl(101, 42%, 47%), #47a36a 35%, #0ca792); 
+ color: var(--text); 
+ font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, sans-serif 
+} 
+.container { 
+ max-width: 980px; 
+ margin: 40px auto; 
+ padding: 24px 
+} 
+.card { 
+ background: rgba(17, 24, 39, .72); 
+ backdrop-filter: saturate(160%) blur(6px); 
+ border: 1px solid rgba(255, 255, 255, .06); 
+ border-radius: 18px; 
+ overflow: hidden 
+} 
+header { 
+ display: flex; 
+ gap: 20px; 
+ align-items: center; 
+ padding: 28px 28px; 
+ border-bottom: 1px solid rgba(158, 46, 46, 0.08) 
+} 
+.avatar { 
+ width: 96px; 
+ height: 96px; 
+ border-radius: 50%; 
+ object-fit: cover; 
+ box-shadow: 0 6px 24px rgb(162, 248, 2) 
+} 
+h1 { 
+ margin: 0; 
+ font-size: 26px; 
+ letter-spacing: .2px 
+} 
+.subtitle { 
+ margin-top: 4px; 
+ color: var(--muted); 
+ font-weight: 500 
+} 
+.contact { 
+ margin-top: 8px; 
+ display: flex; 
+ flex-wrap: wrap; 
+ gap: 16px; 
+ color: var(--text) 
+} 
+.contact a { 
+ color: var(--accent); 
+ text-decoration: none 
+} 
+main { 
+ display: grid; 
+ grid-template-columns: 1.1fr .9fr; 
+ gap: 26px; 
+ padding: 24px 
+} 
+section { 
+ background: rgba(16, 88, 13, 0.664); 
+ border: 1px solid rgba(190, 18, 18, 0.664); 
+ border-radius: 14px; 
+ padding: 18px 
+} 
+section h2 { 
+ margin: 0 0 10px; 
+ font-size: 18px; 
+ color: var(--accent) 
+} 
+section h3 { 
+ margin: 16px 0 6px; 
+ font-size: 16px 
+} 
+ul { 
+ margin: 8px 0 0 20px 
+} 
+li { 
+ margin: 6px 0 
+} 
+.badge { 
+ display: inline-block; 
+ padding: 4px 10px; 
+ border: 1px solid rgb(239, 255, 9); 
+ border-radius: 999px; 
+ color: var(--muted); 
+ font-size: 12px; 
+ margin-right: 8px 
+} 
+.grid-1 { 
+ grid-column: 1 / -1 
+} 
+footer { 
+ padding: 10px 24px 24px; 
+ color: var(--muted); 
+ font-size: 13px 
+} 
+@media (max-width:860px) { 
+ main { 
+ grid-template-columns: 1fr 
+ } 
+}
